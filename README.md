@@ -202,6 +202,24 @@ The simulation will work in CPU mode regardless.
 - Realistic radar equation
 - Thermal noise modeling
 - Range-dependent attenuation
+
+Screenshots:
+<img width="752" height="605" alt="Screenshot 2026-01-24 223138" src="https://github.com/user-attachments/assets/6b103149-0a05-4553-b178-3538abfdce7c" />
+<img width="1395" height="486" alt="Screenshot 2026-01-24 223321" src="https://github.com/user-attachments/assets/861f1b9e-804a-4177-8c8a-ee45f07f70b9" />
+<img width="760" height="609" alt="Screenshot 2026-01-24 223338" src="https://github.com/user-attachments/assets/7f9abb1f-84f4-46cd-886a-93e778665b49" />
+<img width="1400" height="487" alt="Screenshot 2026-01-24 223459" src="https://github.com/user-attachments/assets/7c0853ea-585b-4c42-a2ef-a4ea7c373f41" />
+<img width="1391" height="490" alt="Screenshot 2026-01-24 223933" src="https://github.com/user-attachments/assets/f9a0b0e3-332d-4f76-9b80-57c1b8793946" />
+<img width="771" height="632" alt="Screenshot 2026-01-24 223957" src="https://github.com/user-attachments/assets/8eb1e9ec-1a98-4802-b438-824a7bc2fe20" />
+<img width="1389" height="489" alt="Screenshot 2026-01-24 224110" src="https://github.com/user-attachments/assets/f8aaf1f9-87a1-4745-927b-d32a2bc9275b" />
+<img width="769" height="628" alt="Screenshot 2026-01-24 224131" src="https://github.com/user-attachments/assets/55a54faa-c880-40b3-a34c-897064dda5bd" />
+<img width="1393" height="484" alt="Screenshot 2026-01-24 224511" src="https://github.com/user-attachments/assets/90c027d6-a91e-4cd5-9899-6506fae46b50" />
+<img width="750" height="630" alt="Screenshot 2026-01-24 224529" src="https://github.com/user-attachments/assets/be3f9300-36b9-4e3f-b0cf-ce41918f270a" />
+<img width="1392" height="497" alt="Screenshot 2026-01-23 161748" src="https://github.com/user-attachments/assets/1cfb5f2d-c72f-4c15-836c-ad22d7e9a5bf" />
+<img width="864" height="783" alt="Screenshot 2026-01-23 161803" src="https://github.com/user-attachments/assets/5cb0d0fc-9805-4cb0-a26d-d5917cc1089d" />
+<img width="1379" height="482" alt="Screenshot 2026-01-23 163131" src="https://github.com/user-attachments/assets/6a1dd583-3557-4ebb-aac7-8741d3aefb24" />
+<img width="743" height="673" alt="Screenshot 2026-01-23 163148" src="https://github.com/user-attachments/assets/8212c023-1c73-40cb-a7e2-51421dbccafe" />
+<img width="1393" height="489" alt="Screenshot 2026-01-24 223112" src="https://github.com/user-attachments/assets/9fa3bae0-7d11-43f5-8758-1e2a14b6876c" />
+
 - Doppler from target rotation
 
 ## Author
